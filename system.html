@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System — Olena Zaporozhets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/project.css" />
+</head>
+<body class="project-page" data-theme="design">
+  <!-- ФОНОВОЕ ВИДЕО -->
+  <div id="videoBg">
+    <video
+      id="bgVideo"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="public/video-compressed/0_Dark_Blurry_3840x2160.mp4" type="video/mp4">
+    </video>
+    <div id="videoOverlay"></div>
+  </div>
+
+  <!-- NAV поверх всего — остаётся fixed -->
+  <nav class="project-nav">
+    <a href="index.html" class="project-back">← BACK</a>
+    <div class="project-nav-right">
+      <a href="https://www.linkedin.com/in/alyona-zaporozhets-748985142?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener" class="nav-pill nav-pill--outline">LET'S TALK <span class="dot">•</span></a>
+      <button class="nav-pill nav-pill--dark" id="menuToggle">MENU <span>••</span></button>
+    </div>
+  </nav>
+
+  <!-- Menu -->
+  <div class="m-overlay" id="mOverlay"></div>
+  <div class="m-drop" id="mDrop">
+    <div class="m-card m-card--nav">
+      <a href="index.html" class="m-item" data-page="index.html">HOME <span class="m-dot"></span></a>
+      <a href="system2.html" class="m-item" data-page="system2.html">PROJECT 1 <span class="m-dot"></span></a>
+      <a href="system.html" class="m-item" data-page="system.html">PROJECT 2 <span class="m-dot"></span></a>
+      <a href="system3.html" class="m-item" data-page="system3.html">PROJECT 3 <span class="m-dot"></span></a>
+    </div>
+    <div class="m-card m-card--contact">
+      <a href="https://www.linkedin.com/in/alyona-zaporozhets-748985142?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener" class="m-clink">LINKEDIN <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M1.5 12.5L12.5 1.5M12.5 1.5H4.5M12.5 1.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="mailto:zaporozhets07101993@gmail.com" class="m-clink">EMAIL <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M1.5 12.5L12.5 1.5M12.5 1.5H4.5M12.5 1.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="m-card m-card--status">
+      <span class="m-pulse"></span>
+      <span>Available for projects · Budapest</span>
+    </div>
+  </div>
+
+  <!-- ГОРИЗОНТАЛЬНАЯ ЛЕНТА -->
+  <div class="h-page" id="hPage">
+
+    <!-- ПАНЕЛЬ 1: Герой — текст слева, макет справа -->
+    <section class="h-panel h-panel--hero">
+      <div class="hero-left">
+
+        <h1 class="hero-title">Design<br>System</h1>
+
+        <div class="hero-body">
+
+          <!-- Левый столбик — описание -->
+          <div class="hero-body__text">
+            <p>A scalable design system built on tokens and Figma Variables — unifying three product lines across web and mobile with a shared component library, typography, color, and spacing foundations.</p>
+            <p>Designed to reduce handoff time by ~30%, enforce accessibility, and give teams a clear governance model for evolving the system over time.</p>
+          </div>
+
+          <!-- Правый столбик — детали системы (как SERVICES у Lusion) -->
+          <div class="hero-body__meta">
+
+            <div class="meta-col">
+              <span class="meta-label">COMPONENTS</span>
+              <ul class="meta-list">
+                <li>Buttons &amp; Inputs</li>
+                <li>Navigation</li>
+                <li>Cards &amp; Modals</li>
+                <li>Data Tables</li>
+                <li>Form Elements</li>
+              </ul>
+            </div>
+
+            <div class="meta-col">
+              <span class="meta-label">TOKENS &amp; VARIABLES</span>
+              <ul class="meta-list">
+                <li>Color Tokens</li>
+                <li>Typography Scale</li>
+                <li>Spacing System</li>
+                <li>Figma Variables</li>
+                <li>Dark / Light Mode</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-right">
+        <div class="card-simple">
+          <img src="public/images-webp/system/banner_img_ds.webp" alt="Design System" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ТЕКСТОВАЯ ПАНЕЛЬ -->
+    <section class="h-panel h-panel--quote h-panel--case">
+      <div class="quote-inner quote-inner--case">
+        <span class="quote-num">01</span>
+
+        <div class="case-block">
+          <span class="case-label">Challenge</span>
+          <p class="case-body">As the product grew, keeping the UI consistent became harder — more features, more contributors, no shared rules. Teams duplicated work and created conflicting patterns.</p>
+        </div>
+
+        <div class="case-block">
+          <span class="case-label">Solution</span>
+          <ul class="case-list">
+            <li>Reusable component library with clear properties and predictable states</li>
+            <li>Strong foundations: layout grid, typography, and color system</li>
+            <li>Accessibility embedded from the start — not added later</li>
+          </ul>
+        </div>
+
+        <div class="case-block">
+          <span class="case-label">Impact</span>
+          <ul class="case-list case-list--impact">
+            <li><strong>40% faster delivery</strong> — less duplication and rework</li>
+            <li><strong>3× more consistency</strong> — screens look and behave the same across the product</li>
+            <li><strong>AA+ usability</strong> — accessible patterns reduce risk for all users</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПАНЕЛЬ 2: Карточки — широкая панель -->
+    <section class="h-panel h-panel--cards">
+      <div class="cards-row cards-row--gap">
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/banner_img_ds_1.webp" alt="Design System Banner" />
+        </div>
+
+        <div class="component-spec component-spec--inline">
+          <span class="case-label">Component</span>
+          <h3 class="component-title">Input / <em>Dropdown</em></h3>
+          <p class="component-desc">Clear guidance for every component: when to use it, how to use it, and what each part means.</p>
+
+          <div class="spec-row">
+            <span class="spec-label">Anatomy</span>
+            <p class="spec-value">Label · Description · Field · Helper text · Error message</p>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">Properties</span>
+            <p class="spec-value">State · Filled · Icon · Helper/Error visibility</p>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">States</span>
+            <p class="spec-value">Default · Hover · Active · Error · Disabled · Read-only</p>
+          </div>
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/imput_img_ds.webp" alt="Input / Dropdown" />
+        </div>
+
+        <div class="quote-inner quote-inner--case quote-inner--inline">
+          <span class="quote-num">02</span>
+          <h3 class="component-title">Iconography</h3>
+
+          <div class="case-block">
+            <span class="case-label">Challenge</span>
+            <p class="case-body">As the team scaled, icons became inconsistent and hard to find. Teams picked "close enough" solutions instead of reusing existing ones.</p>
+          </div>
+
+          <div class="case-block">
+            <span class="case-label">Solution</span>
+            <ul class="case-list">
+              <li>Defined standards for size, stroke, spacing, and corner style</li>
+              <li>Structured naming and grouping for easy search and reuse</li>
+              <li>Simple workflow: request → review → approve → release + changelog</li>
+            </ul>
+          </div>
+
+          <div class="case-block">
+            <span class="case-label">Impact</span>
+            <p class="case-body">Faster execution · More consistent UI · Better readability across sizes and themes</p>
+          </div>
+
+          <span class="quote-tag">1,200+ icons · 26 categories · 14 subcategories · 2 styles</span>
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/icon_img_ds.webp" alt="Icons" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/icon_synonim_img_ds.webp" alt="Icon Synonyms" />
+        </div>
+
+        <div class="quote-inner quote-inner--case quote-inner--inline">
+          <span class="quote-num">03</span>
+          <h3 class="component-title">Figma <em>Variables</em></h3>
+          <p class="component-desc">Values drifted, overrides piled up, theme changes broke things. We replaced raw values with a semantic token structure — one change propagates everywhere automatically.</p>
+
+          <div class="spec-row">
+            <span class="spec-label">Color</span>
+            <p class="spec-value"><code>text-primary</code> · <code>bg-surface</code> · <code>border-default</code> — not hardcoded values. Light/Dark as a switch, not a redesign. Contrast rules built into tokens.</p>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">Typography</span>
+            <p class="spec-value"><code>text-header</code> · <code>text-body</code> · <code>text-caption</code> — not "Open Sans 14/20". Covers family · size · line height · letter spacing · weight.</p>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">Spacing</span>
+            <p class="spec-value">Consistent scale across all components and layouts. No magic numbers — every value comes from the token system.</p>
+          </div>
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/primitive_img_ds.webp" alt="Primitives" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/typography_img_ds.webp" alt="Typography" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/design_system_img_ds-1.webp" alt="Design System" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system/figma_v_colors_img_ds.webp" alt="Figma Variables — Colors" />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ПАНЕЛЬ 6: Next project -->
+    <section class="h-panel h-panel--next">
+      <a href="system3.html" class="next-link">
+        <span class="next-label">NEXT PROJECT</span>
+        <span class="next-line"></span>
+        <span class="next-arrow">→</span>
+      </a>
+      <h2 class="next-title">Project 3</h2>
+    </section>
+
+  </div><!-- /h-page -->
+
+  <script src="js/project.js?v=5"></script>
+
+</body>
+</html>

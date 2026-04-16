@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>System 3 — Olena Zaporozhets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/project.css" />
+</head>
+<body class="project-page" data-theme="design">
+
+  <!-- Silk animated background -->
+  <div id="silkBg" style="position:fixed;inset:0;z-index:0;pointer-events:none;"></div>
+
+  <!-- NAV поверх всего — остаётся fixed -->
+  <nav class="project-nav">
+    <a href="index.html" class="project-back">← BACK</a>
+    <div class="project-nav-right">
+      <a href="https://www.linkedin.com/in/alyona-zaporozhets-748985142?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener" class="nav-pill nav-pill--outline">LET'S TALK <span class="dot">•</span></a>
+      <button class="nav-pill nav-pill--dark" id="menuToggle">MENU <span>••</span></button>
+    </div>
+  </nav>
+
+  <!-- Menu -->
+  <div class="m-overlay" id="mOverlay"></div>
+  <div class="m-drop" id="mDrop">
+    <div class="m-card m-card--nav">
+      <a href="index.html" class="m-item" data-page="index.html">HOME <span class="m-dot"></span></a>
+      <a href="system2.html" class="m-item" data-page="system2.html">PROJECT 1 <span class="m-dot"></span></a>
+      <a href="system.html" class="m-item" data-page="system.html">PROJECT 2 <span class="m-dot"></span></a>
+      <a href="system3.html" class="m-item" data-page="system3.html">PROJECT 3 <span class="m-dot"></span></a>
+    </div>
+    <div class="m-card m-card--contact">
+      <a href="https://www.linkedin.com/in/alyona-zaporozhets-748985142?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener" class="m-clink">LINKEDIN <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M1.5 12.5L12.5 1.5M12.5 1.5H4.5M12.5 1.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="mailto:zaporozhets07101993@gmail.com" class="m-clink">EMAIL <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M1.5 12.5L12.5 1.5M12.5 1.5H4.5M12.5 1.5V9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="m-card m-card--status">
+      <span class="m-pulse"></span>
+      <span>Available for projects · Budapest</span>
+    </div>
+  </div>
+
+  <!-- ГОРИЗОНТАЛЬНАЯ ЛЕНТА -->
+  <div class="h-page" id="hPage">
+
+    <!-- ПАНЕЛЬ 1: Герой — текст слева, макет справа -->
+    <section class="h-panel h-panel--hero">
+      <div class="hero-left">
+
+        <h1 class="hero-title">Employee Time<br>Management</h1>
+
+        <div class="hero-body">
+
+          <!-- Левый столбик — описание -->
+          <div class="hero-body__text">
+            <p>Reporter PML is an internal tool designed for tracking time, managing workloads, and reporting project data across multiple teams. The original system suffered from critical usability issues that hindered productivity and slowed down user adoption. This redesign focuses on creating a unified, data-driven experience that prioritizes clarity, efficiency, and intuitive control.</p>
+            <a href="https://report-iota-wheat.vercel.app/" target="_blank" rel="noopener" class="project-cta"><span class="cta-dot">•</span> VIEW PROJECT PROTOTYPE</a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-right">
+        <div class="card-simple">
+          <video autoplay loop muted playsinline style="width:100%;height:100%;object-fit:cover;display:block;">
+            <source src="public/images-webp/system3/video_3.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ТЕКСТОВАЯ ПАНЕЛЬ -->
+    <section class="h-panel h-panel--quote h-panel--case">
+      <div class="quote-inner quote-inner--case">
+        <span class="quote-num">01</span>
+
+        <div class="case-block">
+          <span class="case-label">Challenge</span>
+          <ul class="case-list">
+            <li><strong>Fragmented Flows</strong> — Time tracking, leave management, and reporting existed in silos with no clear hierarchy, forcing users to switch between multiple tabs.</li>
+            <li><strong>Inconsistent Data Visualization</strong> — A lack of interactive filtering meant users couldn't compare periods or grasp key metrics at a glance.</li>
+            <li><strong>Complex Approval Workflows</strong> — Differentiating between pending, approved, and rejected submissions was difficult, creating significant administrative bottlenecks.</li>
+            <li><strong>No Team Overview</strong> — Managers lacked visibility into workload distribution, making resource planning reactive rather than proactive.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПАНЕЛЬ 2: Карточки — широкая панель -->
+    <section class="h-panel h-panel--cards">
+      <div class="cards-row cards-row--gap">
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/1_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="quote-inner quote-inner--case quote-inner--inline">
+          <div class="case-block">
+            <span class="case-label">Solution</span>
+            <ul class="case-list">
+              <li><strong>Unified Dashboard</strong> — Introduced interactive charts, summary cards, and trend indicators for immediate data digestion.</li>
+              <li><strong>Real-time Time Tracker</strong> — Built a seamless tracker with manual entry options, billable toggles, and a weekly progress overview.</li>
+              <li><strong>Workload Module</strong> — Created a dedicated view with color-coded capacity statuses: Overloaded · Busy · Available · Free.</li>
+              <li><strong>Calendar-First Leave Management</strong> — Integrated policy information and upcoming leave visibility directly into a monthly calendar view.</li>
+              <li><strong>Redesigned Approval Module</strong> — Developed a Kanban-like status breakdown with actionable filters to streamline the verification process.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/2_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="quote-inner quote-inner--case quote-inner--inline">
+          <div class="case-block">
+            <span class="case-label">Impact</span>
+            <ul class="case-list case-list--impact">
+              <li><strong>35% Reduction in Time-to-Insight</strong> — Interactive dashboards successfully replaced static tables.</li>
+              <li><strong>40% Faster Approval Cycles</strong> — Clear status indicators and bulk actions drastically reduced administrative back-and-forth.</li>
+              <li><strong>Higher Adoption Rates</strong> — Simplified daily logging reduced friction, leading to more consistent and accurate data entry.</li>
+              <li><strong>Better Resource Planning</strong> — Managers now have an instant, real-time view of team capacity and availability.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/8_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/3_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="quote-inner quote-inner--case quote-inner--inline">
+          <h3 class="component-title">Functional Highlights</h3>
+
+          <div class="case-block">
+            <span class="case-label">Dashboard</span>
+            <p class="case-body">Interactive charts with a seamless toggle between bar and line views. Summary cards provide high-level data on total hours, efficiency, active projects, and team size.</p>
+          </div>
+
+          <div class="case-block">
+            <span class="case-label">Time Tracking</span>
+            <p class="case-body">An intuitive "What are you working on?" form featuring project search, task descriptions, and work-type categories. Includes a built-in progress bar for weekly targets.</p>
+          </div>
+
+          <div class="case-block">
+            <span class="case-label">Workload</span>
+            <p class="case-body">A comprehensive weekly capacity view per employee. Role-based and project-based filters allow for granular analysis and better task distribution.</p>
+          </div>
+
+          <div class="case-block">
+            <span class="case-label">Leave Management</span>
+            <p class="case-body">A clean monthly calendar with "click-to-book" functionality. Summary cards display real-time balances for vacation, sick leave, and floating holidays.</p>
+          </div>
+
+          <div class="case-block">
+            <span class="case-label">Approvals &amp; Confirmation</span>
+            <p class="case-body">Metric cards display totals for pending, approved, and rejected entries. Status chips and actionable buttons are integrated into every table row for quick processing.</p>
+          </div>
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/4_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/5_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/6_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="card-simple">
+          <img src="public/images-webp/system3/7_img_Rep.webp" alt="Reporter PML" />
+        </div>
+
+        <div class="card-simple">
+          <video autoplay loop muted playsinline style="width:100%;height:100%;object-fit:cover;display:block;">
+            <source src="public/images-webp/system3/video_1.mp4" type="video/mp4">
+          </video>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ПАНЕЛЬ 6: Next project -->
+    <section class="h-panel h-panel--next">
+      <a href="system2.html" class="next-link">
+        <span class="next-label">NEXT PROJECT</span>
+        <span class="next-line"></span>
+        <span class="next-arrow">→</span>
+      </a>
+      <h2 class="next-title">Project 1</h2>
+    </section>
+
+  </div><!-- /h-page -->
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="js/silk-bg.js"></script>
+  <script src="js/project.js?v=5"></script>
+
+</body>
+</html>

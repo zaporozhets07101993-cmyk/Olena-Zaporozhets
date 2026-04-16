@@ -1,0 +1,14 @@
+{
+  "name": "olena-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "compress:images": "node scripts/compress-images.js",
+    "compress:videos": "node scripts/compress-videos.js"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "sharp": "^0.33.5"
+  }
+}
